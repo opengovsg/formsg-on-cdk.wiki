@@ -11,3 +11,4 @@ The guide consists of two sections:
 Further guides will be made available in due time. These include:
 - Assigning a domain name (like form.gov.sg) to a Form deployment
 - Setting up infrastructure to access the database
+- Preparing your own copy of the Form codebase, without Singapore-specific features
