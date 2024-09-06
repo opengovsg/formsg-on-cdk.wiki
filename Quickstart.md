@@ -5,7 +5,8 @@ which is distinct from the page flow used in the more detailed guide.
 
 # Getting Started
 
-- Obtain an account with an SMTP service. This could be a SaaS provider like SendGrid, Postmark or MailerSend.
+- Obtain an account with an SMTP service. This could be a SaaS provider like SendGrid, Postmark or MailerSend,
+  or an email account provided by your systems administrator.
 - Visit this [quick create page](https://ap-southeast-1.console.aws.amazon.com/cloudformation/home#/stacks/quickcreate?templateURL=https%3A%2F%2Fformsg-on-cdk.s3.ap-southeast-1.amazonaws.com%2Findex.yml).  
 ![quickstart-1](https://github.com/user-attachments/assets/26a92d66-9c22-4bb6-8850-31249d831b72)
 - Fill up the form with the following details:
