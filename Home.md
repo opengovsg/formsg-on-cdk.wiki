@@ -2,7 +2,7 @@ This wiki serves to guide readers, step by step, through the process of using fo
 
 It assumes that the reader has obtained an Amazon Web Services account beforehand.
 
-If you are impatient, a quickstart is available.
+If you are in a hurry, a [quickstart](./Quickstart) is available.
 
 The guide consists of two sections:
 - Signing up for an email account (using a provider called MailerSend)
