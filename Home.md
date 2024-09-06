@@ -5,7 +5,7 @@ It assumes that the reader has obtained an Amazon Web Services account beforehan
 If you are in a hurry, a [quickstart](./Quickstart) is available.
 
 The guide consists of two sections:
-- Signing up for an email account (using a provider called MailerSend)
+- Signing up for an email account
 - Using the CloudFormation template from formsg-on-cdk to set up Form
 
 Further guides will be made available in due time. These include:
