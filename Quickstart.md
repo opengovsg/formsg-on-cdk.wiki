@@ -1,7 +1,7 @@
 If you are in a hurry and want a quick rundown of how to set this up, follow these instructions.
 
 **NOTE:** This quick start uses the quick create CloudFormation page from Amazon Web Services, 
-which is distinct from the page flow used in the more detailed guide
+which is distinct from the page flow used in the more detailed guide.
 
 # Getting Started
 
@@ -24,4 +24,4 @@ https://go.gov.sg/form-cdk-cloudformation
 
 This is the same template that is used in the quick create page used in this guide.
 
-The CloudFormation template can also be found in the assets of each formsg-on-cdk [release](https://github.com/opengovsg/formsg-on-cdk/releases)
+The CloudFormation template can also be found in the assets of each formsg-on-cdk [release](https://github.com/opengovsg/formsg-on-cdk/releases).
