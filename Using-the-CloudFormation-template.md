@@ -6,6 +6,8 @@ This step-by-step guide will take the reader through setting up Form on an AWS a
 
 # Caveats
 This template will create resources that either fall outside the AWS Free Tier, or will cause spending beyond the Free Tier.
+Please ensure that you are able and authorized to pay for the spending incurred on AWS before proceeding to deploy.
+
 In particular, the template will create:
 
 - Dependencies on Fargate
