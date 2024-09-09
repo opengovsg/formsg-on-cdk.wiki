@@ -9,6 +9,10 @@ which is distinct from the page flow used in the more detailed guide.
   or an email account provided by your systems administrator.
 - Visit this [quick create page](https://ap-southeast-1.console.aws.amazon.com/cloudformation/home#/stacks/quickcreate?templateURL=https%3A%2F%2Fformsg-on-cdk.s3.ap-southeast-1.amazonaws.com%2Findex.yml).  
 ![quickstart-1](https://github.com/user-attachments/assets/26a92d66-9c22-4bb6-8850-31249d831b72)
+
+  Note that this quick create page will create the CloudFormation stack in the ap-southeast-1 region.  
+  If you wish to create this in a different region, edit the page URL accordingly.
+
 - Fill up the form with the following details:
   - SMTP credentials  
 ![quickstart-2](https://github.com/user-attachments/assets/8bede3fa-c9cd-4a91-82cc-58357e114c3f)
