@@ -4,7 +4,7 @@ It assumes that the reader has obtained an Amazon Web Services account beforehan
 
 # Prerequisite
 
-Before you begin, you should obtain [an account to send emails](./Signing-up-for-an-email-account)
+Before you begin, you should obtain [an account to send emails](./Signing-up-for-an-email-account).
 
 # Deploying Form
 
