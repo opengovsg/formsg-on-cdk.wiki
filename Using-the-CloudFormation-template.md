@@ -19,8 +19,8 @@ Depending on usage patterns, you may also have to pay for network transfer data 
 - Login to the AWS console. From there, navigate to CloudFormation by using the search bar
 ![cf-1](https://github.com/user-attachments/assets/9560cbdf-8637-4a70-8ea2-1c74292151d3)
 
-- Create a new stack.
-  - Either click `Create stack` when prompted, or
+- Create a new stack. Either:
+  - Click `Create stack` when prompted, or
   - Choose `Stacks` from the sidebar, find the `Create stack` button on the right, then `With new resources (standard)`
 ![cf-2](https://github.com/user-attachments/assets/aed8258d-ebc8-4a3c-a8b6-f523acde5384)
 
@@ -28,6 +28,7 @@ Depending on usage patterns, you may also have to pay for network transfer data 
   Specify `https://formsg-on-cdk.s3.ap-southeast-1.amazonaws.com/index.yml` as the url.
 ![cf-3](https://github.com/user-attachments/assets/71223cf6-3c62-4f5d-b087-782eb1383fc9)
 
+- Click `Next`.
 - Scroll down, then enter the following details:
   - The server, username and password used for your SMTP service, to send emails, and
     an email address that the service will allow you to use to send emails from the application
