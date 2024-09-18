@@ -2,7 +2,7 @@ This step-by-step guide will take the reader through setting up Form on an AWS a
 
 # Prerequisites
 - An AWS account
-- An account with an SMTP service, such as MailerSend, or your government email servers
+- An [account](./Signing-up-for-email) with an SMTP service, such as MailerSend, or your government email servers
 
 # Caveats
 This template will create resources that either fall outside the AWS Free Tier, or will cause spending beyond the Free Tier.
