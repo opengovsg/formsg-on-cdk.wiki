@@ -8,10 +8,7 @@ This step-by-step guide will take the reader through setting up Form on an AWS a
 This template will create resources that either fall outside the AWS Free Tier, or will cause spending beyond the Free Tier.
 Please ensure that you are able and authorized to pay for the spending incurred on AWS before proceeding to deploy.
 
-In particular, the template will create:
-
-- Dependencies on Fargate
-- A DocumentDB cluster that uses two t3-medium instances (AWS Free Tier only provides enough compute hours per month for one)
+In particular, the template will create dependencies on Fargate, which are not under the AWS Free Tier.
 
 Depending on usage patterns, you may also have to pay for network transfer data between your Form deployment and your users.
 
