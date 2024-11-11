@@ -25,8 +25,12 @@ Depending on usage patterns, you may also have to pay for network transfer data 
 ![cf-2](https://github.com/user-attachments/assets/aed8258d-ebc8-4a3c-a8b6-f523acde5384)
 
 - Select `Choose an existing template`, and select `Amazon S3 URL` as your template source.  
-  Specify `https://formsg-on-cdk.s3.ap-southeast-1.amazonaws.com/index.yml` as the url.
 ![cf-3](https://github.com/user-attachments/assets/71223cf6-3c62-4f5d-b087-782eb1383fc9)
+
+
+  Specify `https://formsg-on-cdk.s3.ap-southeast-1.amazonaws.com/index.yml` as the url.
+
+
 
 - Click `Next`.
 - Scroll down, then enter the following details:
@@ -43,9 +47,10 @@ Depending on usage patterns, you may also have to pay for network transfer data 
   everything will be neatly removed, so that you can attempt the deployment again.
 ![cf-6](https://github.com/user-attachments/assets/6d058e6f-9b20-483c-ad9f-9aea3b6505eb)
 
-- Click `Next`.
 - Check `I acknowledge that AWS CloudFormation might create IAM resources`.
 ![cf-7](https://github.com/user-attachments/assets/bcc69c37-d3b5-4a46-8526-105d7cb0f0d0)
+
+- Click `Next`.
 
 - Wait ten to fifteen minutes as CloudFormation creates your stack. You may track progress by
   observing the events that appear as time passes.
